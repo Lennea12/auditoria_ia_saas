@@ -1,0 +1,8 @@
+Evidencia del Sprint 1
+
+Proyecto: Plataforma SaaS de Auditoría Documental y Legal con IA.
+
+En esta práctica se utilizó Git para controlar versiones del proyecto.
+Se creó una rama secundaria llamada sprint1-desarrollo.
+Se realizaron commits para guardar avances del sistema.
+Después se solicitará autorización para unir la rama secundaria a master.
